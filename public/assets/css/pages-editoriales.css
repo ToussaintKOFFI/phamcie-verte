@@ -1,0 +1,247 @@
+/* Visuels locaux et finition commune aux pages éditoriales et à la boutique. */
+.site-public .health-page,
+.site-public .page-pharmacie,
+.site-public .contact-page { background: #fffdf7; }
+
+.site-public .health-page .container,
+.site-public .page-pharmacie .container,
+.site-public .contact-page .container { width: min(100% - 48px, 1280px); }
+
+/* Encyclopédie : un vrai visuel de plante et de tisane remplace la scène 3D générique. */
+.site-public .health-page .health-hero {
+  min-height: clamp(380px, 42vw, 570px);
+  background-color: #123d29;
+  background-image: url("../images/hero-pharmacie-verte.jpg");
+  background-position: center 43%;
+  background-size: cover;
+}
+.site-public .health-page .health-hero::after {
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(7, 39, 26, .92) 0%, rgba(8, 46, 30, .79) 39%, rgba(8, 46, 30, .22) 72%, rgba(8, 46, 30, .06) 100%);
+}
+.site-public .health-page .health-three-scene,
+.site-public .health-page .health-hero-glow { display: none; }
+.site-public .health-page .health-hero-grid { position: relative; z-index: 2; width: min(100% - 48px, 1280px); }
+.site-public .health-page .health-hero-copy { max-width: 700px; }
+.site-public .health-page .health-hero h1 { max-width: 680px; font-size: clamp(42px, 5.5vw, 72px); letter-spacing: -.045em; }
+.site-public .health-page .health-hero-lead { max-width: 620px; font-size: clamp(15px, 1.35vw, 18px); line-height: 1.75; }
+.site-public .health-page .health-hero-caption { z-index: 2; color: #fff; }
+.site-public .health-page .health-hero-caption small { display: none; }
+.site-public .health-page .health-actions .button-light { min-height: 46px; padding: 12px 19px; border-radius: 999px; color: #183d26; background: #e5b943; }
+.site-public .health-page .health-text-link { color: #f4f5e8; }
+
+.site-public .health-page .health-page-banner {
+  position: relative;
+  isolation: isolate;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(56px, 7vw, 90px) 0;
+  background-color: #123d29;
+  background-position: center right;
+  background-size: cover;
+}
+.site-public .health-page .health-page-banner::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(8, 48, 31, .97) 0%, rgba(8, 48, 31, .9) 44%, rgba(8, 48, 31, .22) 100%);
+  content: "";
+}
+.site-public .health-page .health-page-banner--plants { background-image: url("../images/hero-pharmacie-verte.jpg"); }
+.site-public .health-page .health-page-banner--advice,
+.site-public .health-page .health-page-banner--news { background-image: url("../images/pharmacie_verte_conseils_hero.jpg"); }
+.site-public .health-page .health-page-banner .container { position: relative; z-index: 1; }
+.site-public .health-page .health-page-banner .eyebrow { color: #f0ce6d; }
+.site-public .health-page .health-page-banner h1 { max-width: 760px; font-size: clamp(40px, 5vw, 66px); letter-spacing: -.045em; }
+.site-public .health-page .health-page-banner p:last-child { max-width: 620px; color: #e0e9dd; font-size: 15px; }
+
+/* Fiches et articles : le contenu publié sert de visuel de héros. */
+.site-public .health-article-header { padding: 45px 0; background: linear-gradient(115deg, #0c3d2a, #174e35); }
+.site-public .health-article-header-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(300px, .8fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+.site-public .health-article-header-copy { min-width: 0; }
+.site-public .health-article-header .health-kicker { color: #f0ce6d; }
+.site-public .health-article-header h1 { max-width: 760px; font-size: clamp(38px, 4.7vw, 62px); }
+.site-public .health-article-header .health-article-summary { max-width: 680px; color: #e0e9dd; font-size: 15px; line-height: 1.75; }
+.site-public .health-article-header-image {
+  height: clamp(230px, 27vw, 360px);
+  overflow: hidden;
+  margin: 0;
+  border: 5px solid rgba(255, 255, 255, .15);
+  border-radius: 20px;
+  background: #dfead9;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, .2);
+}
+.site-public .health-article-header-image img { width: 100%; height: 100%; object-fit: cover; }
+.site-public .health-page .health-article-body-grid { padding-top: 48px; }
+.site-public .health-page .health-article-aside { border: 1px solid #e4eadd; border-radius: 16px; background: #f8faf4; }
+
+/* Qui sommes-nous : la photo de l’équipe et des formations accompagne le récit. */
+.site-public .page-pharmacie .pharmacy-hero {
+  min-height: 540px;
+  padding-block: 54px;
+  background: linear-gradient(110deg, #0b3e29 0%, #174b34 55%, #173d2b 100%);
+}
+.site-public .page-pharmacie .pharmacy-hero::after { background: linear-gradient(90deg, rgba(8, 45, 29, .4), rgba(8, 45, 29, .04)); }
+.site-public .page-pharmacie .three-scene-pharmacy-hero,
+.site-public .page-pharmacie .pharmacy-hero-glow { display: none; }
+.site-public .page-pharmacie .pharmacy-hero-grid { position: relative; z-index: 2; width: min(100% - 48px, 1280px); }
+.site-public .page-pharmacie .pharmacy-hero h1 { font-size: clamp(44px, 5.4vw, 70px); letter-spacing: -.045em; }
+.site-public .page-pharmacie .pharmacy-hero-image { overflow: hidden; border: 5px solid rgba(255,255,255,.16); border-radius: 20px; box-shadow: 0 24px 60px rgba(0,0,0,.2); }
+.site-public .page-pharmacie .pharmacy-hero-image img { object-position: center; }
+.site-public .page-pharmacie .pharmacy-story,
+.site-public .page-pharmacie .pharmacy-purpose,
+.site-public .page-pharmacie .pharmacy-team { background-color: #fffdf7; }
+
+/* Contact : une image chaleureuse, avec contraste suffisant pour les appels à l’action. */
+.site-public .contact-page .contact-hero {
+  min-height: clamp(390px, 43vw, 570px);
+  background-color: #123d29;
+  background-image: url("../images/hero-pharmacie-verte.jpg");
+  background-position: center 45%;
+  background-size: cover;
+}
+.site-public .contact-page .contact-hero::after {
+  background: linear-gradient(90deg, rgba(7, 39, 26, .94) 0%, rgba(8, 46, 30, .8) 45%, rgba(8, 46, 30, .22) 100%);
+}
+.site-public .contact-page .contact-three-scene,
+.site-public .contact-page .contact-hero-glow { display: none; }
+.site-public .contact-page .contact-hero-content { width: min(100% - 48px, 1280px); }
+.site-public .contact-page .contact-hero-note { display: none; }
+.site-public .contact-page .contact-hero-content .eyebrow-light { color: #f0ce6d; }
+.site-public .contact-page .contact-hero-content h1 { max-width: 720px; color: #fff; font-size: clamp(42px, 5.4vw, 72px); letter-spacing: -.045em; }
+.site-public .contact-page .contact-hero-content .button-light { min-height: 46px; padding: 12px 19px; border-radius: 999px; color: #183d26; background: #e5b943; }
+.site-public .contact-page .contact-detail-card { border: 1px solid #e4eadd; border-radius: 18px; background: #fff; box-shadow: 0 12px 32px rgba(23, 60, 40, .06); }
+.site-public .contact-page .contact-form { border: 1px solid #e2e9dd; border-radius: 20px; background: #fff; box-shadow: 0 15px 40px rgba(23, 60, 40, .07); }
+
+/* Boutique : filtres plus lisibles, cartes arrondies et actions panier toujours visibles. */
+.site-public .shop-hero {
+  min-height: clamp(350px, 39vw, 510px);
+  background-color: #123d29;
+  background-image: url("../images/hero-pharmacie-verte.jpg");
+  background-position: center 43%;
+  background-size: cover;
+}
+.site-public .shop-hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(90deg, rgba(7, 39, 26, .95) 0%, rgba(8, 46, 30, .78) 43%, rgba(8, 46, 30, .16) 100%);
+  content: "";
+}
+.site-public .shop-hero .three-scene-shop { display: none; }
+.site-public .shop-hero-content { width: min(100% - 48px, 1280px); padding-block: clamp(70px, 8vw, 110px); }
+.site-public .shop-hero-content h1 { font-size: clamp(42px, 5.4vw, 70px); letter-spacing: -.045em; }
+.site-public .shop-hero-content .button-light { min-height: 46px; padding: 12px 19px; border: 0; border-radius: 999px; color: #183d26; background: #e5b943; }
+.site-public .shop-section { background: #fffdf7; }
+.site-public .shop-section-heading { margin-bottom: 22px; }
+.site-public .shop-categories { gap: 9px; margin-bottom: 22px; }
+.site-public .shop-categories a { padding: 10px 15px; border-color: #e2e8dd; border-radius: 999px; background: #fff; font-size: 11px; font-weight: 700; }
+.site-public .shop-categories a:hover,
+.site-public .shop-categories a.is-active { border-color: #075333; background: #075333; }
+.site-public .shop-filters { grid-template-columns: minmax(190px, 2fr) repeat(3, minmax(125px, 1fr)); gap: 13px; margin-bottom: 28px; padding: 17px; border: 1px solid #e4eadd; border-radius: 18px; background: #fff; box-shadow: 0 8px 25px rgba(23, 60, 40, .045); }
+.site-public .shop-filters input[type="search"],
+.site-public .shop-filters input[type="number"],
+.site-public .shop-filters select { min-height: 42px; border-color: #e1e7dc; border-radius: 10px; }
+.site-public .shop-filters .shop-check { min-height: 32px; }
+.site-public .shop-filters .button,
+.site-public .shop-filters .shop-reset { grid-column: auto; }
+.site-public .shop-filters .button { border-radius: 999px; }
+.site-public .shop-product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.site-public .shop-product-card { overflow: hidden; padding: 10px; border: 1px solid #e7ebdf; border-radius: 17px; background: #fff; box-shadow: 0 8px 24px rgba(24, 56, 36, .055); }
+.site-public .shop-product-card:hover { transform: translateY(-3px); border-color: #cedbc9; box-shadow: 0 16px 34px rgba(24, 56, 36, .1); }
+.site-public .shop-product-card .product-image { height: 240px; overflow: hidden; border-radius: 12px; background: #f3f6ec; }
+.site-public .shop-product-card .product-image img { transition: transform .45s ease; }
+.site-public .shop-product-card:hover .product-image img { transform: scale(1.04); }
+.site-public .shop-product-card .product-info { display: flex; min-height: 185px; flex-direction: column; align-items: stretch; padding: 14px 5px 5px; }
+.site-public .shop-product-card .product-info h3 { margin: 7px 0; font-size: 17px; }
+.site-public .shop-product-card .product-price { margin: 6px 0 12px; }
+.site-public .shop-product-availability { display: inline-flex; align-self: flex-start; padding: 5px 9px; border-radius: 999px; background: #edf6e8; font-size: 10px; font-weight: 750; }
+.site-public .shop-product-availability.in-stock { color: #27653a; }
+.site-public .shop-product-availability.out-of-stock { color: #8a5148; background: #f8eeeb; }
+.site-public .shop-product-card .product-badge { padding: 7px 10px; border-radius: 999px; color: #183d26; background: #e5b943; font-weight: 750; }
+.site-public .shop-product-card .shop-product-actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; margin-top: auto; }
+.site-public .shop-product-actions .button { min-height: 40px; padding: 0 10px; border-radius: 999px; font-size: 10px; }
+.site-public .shop-product-actions .add-to-cart-form { min-width: 0; margin: 0; }
+.site-public .shop-product-actions .add-to-cart-form button { width: 100%; }
+.site-public .shop-product-actions .button:disabled { opacity: .5; cursor: not-allowed; }
+.site-public .shop-pagination a { display: inline-grid; min-width: 40px; height: 40px; place-items: center; border: 1px solid #e2e8dd; border-radius: 50%; background: #fff; }
+.site-public .shop-pagination a.is-active { border-color: #075333; color: #fff; background: #075333; }
+.site-public .shop-empty-state { border: 1px solid #e4eadd; border-radius: 18px; background: #fff; }
+.site-public .product-add-form .button,
+.site-public .related-products .add-to-cart-form .button { min-height: 44px; border: 0; border-radius: 999px; background: #075333; font-weight: 750; }
+.site-public .related-products .product-card { overflow: hidden; border: 1px solid #e7ebdf; border-radius: 16px; background: #fff; box-shadow: 0 8px 24px rgba(24, 56, 36, .05); }
+.site-public .related-products .product-info .add-to-cart-form { margin-top: 10px; }
+.site-public .site-notification { z-index: 120; border-radius: 999px; box-shadow: 0 12px 34px rgba(12, 53, 34, .18); }
+
+.site-public .health-products .health-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.site-public .health-products .health-product-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 14px; border: 1px solid #e3e9dd; border-radius: 16px; box-shadow: 0 8px 25px rgba(24, 56, 36, .05); }
+.site-public .health-products .health-product-link { min-width: 0; }
+.site-public .health-products .health-product-card img { width: 74px; height: 74px; flex: 0 0 74px; border-radius: 12px; }
+.site-public .health-products .health-product-card strong { font-family: inherit; font-size: 14px; font-weight: 750; }
+.site-public .health-products .health-product-card small { color: #075333; font-size: 12px; font-weight: 750; }
+.site-public .health-products .health-product-card form { grid-column: 2; grid-row: 1; margin: 0; }
+.site-public .health-products .health-product-card .button { min-height: 40px; padding: 9px 13px; border-radius: 999px; white-space: nowrap; }
+.site-public .health-products .shop-product-availability { grid-column: 2; grid-row: 1; margin: 0; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .site-public .shop-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-public .shop-filters .shop-search { grid-column: 1 / -1; }
+  .site-public .shop-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-public .pharmacy-hero-image { min-height: 260px; }
+}
+
+@media (max-width: 760px) {
+  .site-public .health-page .container,
+  .site-public .page-pharmacie .container,
+  .site-public .contact-page .container,
+  .site-public .health-page .health-hero-grid,
+  .site-public .shop-hero-content { width: min(100% - 32px, 620px); }
+  .site-public .health-page .health-hero { min-height: 510px; background-position: 58% center; }
+  .site-public .health-page .health-hero::after,
+  .site-public .contact-page .contact-hero::after,
+  .site-public .shop-hero::before { background: linear-gradient(90deg, rgba(7, 39, 26, .9), rgba(8, 46, 30, .62)); }
+  .site-public .health-page .health-hero-caption { display: none; }
+  .site-public .health-page .health-page-banner { min-height: 245px; background-position: 65% center; }
+  .site-public .health-page .health-page-banner::before { background: linear-gradient(90deg, rgba(8, 48, 31, .93), rgba(8, 48, 31, .65)); }
+  .site-public .health-article-header-grid { grid-template-columns: 1fr; gap: 22px; }
+  .site-public .health-article-header-image { height: 235px; }
+  .site-public .page-pharmacie .pharmacy-hero { min-height: 0; padding-block: 40px; }
+  .site-public .page-pharmacie .pharmacy-hero-grid { min-height: 0; padding-block: 24px; }
+  .site-public .page-pharmacie .pharmacy-hero-image { display: block; min-height: 240px; margin: 2px 0 0; }
+  .site-public .contact-page .contact-hero { min-height: 440px; background-position: 62% center; }
+  .site-public .contact-page .contact-hero-content { padding-block: 70px; }
+  .site-public .shop-hero { min-height: 390px; background-position: 58% center; }
+  .site-public .shop-product-grid { gap: 12px; }
+  .site-public .shop-product-card .product-image { height: 195px; }
+  .site-public .shop-product-card .product-info { min-height: 195px; }
+  .site-public .shop-product-card .shop-product-actions { grid-template-columns: 1fr; }
+  .site-public .health-products .health-product-grid { grid-template-columns: 1fr; }
+  .site-public .health-products .health-product-card form,
+  .site-public .health-products .health-product-card .shop-product-availability { grid-column: 2; grid-row: 2; justify-self: end; }
+  .site-public .health-products .health-product-card .button { font-size: 9px; }
+}
+
+@media (max-width: 440px) {
+  .site-public .shop-filters { grid-template-columns: 1fr; }
+  .site-public .shop-filters .shop-search { grid-column: auto; }
+  .site-public .shop-filters .shop-check { grid-column: auto; }
+  .site-public .shop-filters .button { grid-column: 1 / -1; }
+  .site-public .shop-product-grid { grid-template-columns: 1fr; }
+  .site-public .shop-product-card .product-image { height: 250px; }
+  .site-public .shop-product-card .product-info { min-height: 0; }
+  .site-public .shop-product-card .shop-product-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-public .shop-product-card,
+  .site-public .shop-product-card .product-image img { transition: none; }
+}
+
+

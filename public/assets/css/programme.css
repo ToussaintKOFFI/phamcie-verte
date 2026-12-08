@@ -1,0 +1,368 @@
+.programme-page,
+.programme-detail {
+  color: #23392d;
+  background: #f8f7f1;
+}
+
+.programme-banner {
+  padding: clamp(72px, 9vw, 112px) 0;
+  color: #fff;
+  background: linear-gradient(115deg, #0d3d2b, #1a6241);
+}
+
+.programme-banner h1 {
+  max-width: 760px;
+  margin: 12px 0 16px;
+  color: #fff;
+  font-family: var(--serif);
+  font-size: clamp(46px, 7vw, 78px);
+  line-height: 1;
+  letter-spacing: -.035em;
+}
+
+.programme-banner h1 em {
+  color: #d3dbb3;
+  font-weight: 400;
+}
+
+.programme-banner p:last-child {
+  max-width: 620px;
+  margin: 0;
+  color: #d4e0d4;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.programme-catalogue {
+  background: #f8f7f1;
+}
+
+.programme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.programme-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(34, 65, 45, .08);
+}
+
+.programme-card-image,
+.programme-card-placeholder {
+  display: grid;
+  height: 230px;
+  place-items: center;
+  overflow: hidden;
+  background: #e8ede2;
+}
+
+.programme-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.programme-card:hover .programme-card-image img {
+  transform: scale(1.035);
+}
+
+.programme-card-placeholder {
+  color: #6d8b63;
+  font-size: 42px;
+}
+
+.programme-card-content {
+  display: grid;
+  gap: 10px;
+  padding: 21px;
+}
+
+.programme-kicker {
+  margin: 0;
+  color: #987b34;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.programme-card-content h2 {
+  margin: 0;
+  color: #173d2b;
+  font-family: var(--serif);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.programme-card-content h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.programme-card-content > p {
+  margin: 0;
+  color: #667366;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.programme-card-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid #e8ede6;
+  color: #657365;
+  font-size: 11px;
+}
+
+.programme-card-meta strong {
+  color: #2d603f;
+}
+
+.programme-empty {
+  max-width: 600px;
+  margin: auto;
+  padding: 60px 20px;
+  color: #536457;
+  text-align: center;
+}
+
+.programme-empty > span {
+  color: #6d8b63;
+  font-size: 32px;
+}
+
+.programme-empty h2 {
+  margin-top: 12px;
+  color: #214b38;
+  font-family: var(--serif);
+}
+
+.programme-detail-hero {
+  padding: 55px 0;
+  background: #f7f8f2;
+}
+
+.programme-back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #4a7052;
+  font-size: 12px;
+}
+
+.programme-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, .72fr);
+  align-items: center;
+  gap: 8%;
+}
+
+.programme-detail-copy h1 {
+  margin: 10px 0 16px;
+  color: #173d2b;
+  font-family: var(--serif);
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 1;
+}
+
+.programme-detail-copy > p {
+  color: #637266;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.programme-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 22px;
+  color: #718071;
+  font-size: 11px;
+}
+
+.programme-detail-meta span {
+  display: grid;
+  gap: 4px;
+}
+
+.programme-detail-meta strong {
+  color: #2d603f;
+  font-size: 13px;
+}
+
+.programme-detail-visual {
+  display: grid;
+  min-height: 330px;
+  place-items: center;
+  overflow: hidden;
+  color: #829b80;
+  background: #e6eee2;
+  font-size: 72px;
+}
+
+.programme-detail-visual img {
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  object-fit: cover;
+}
+
+.programme-detail-content {
+  background: #fff;
+}
+
+.programme-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+  align-items: start;
+  gap: clamp(30px, 7vw, 80px);
+}
+
+.programme-prose {
+  color: #57685a;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.programme-prose h2,
+.programme-registration h2 {
+  margin: 0 0 18px;
+  color: #173d2b;
+  font-family: var(--serif);
+  font-size: 30px;
+}
+
+.programme-module-list {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: modules;
+}
+
+.programme-module-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px;
+  border: 1px solid #e3e9e0;
+  background: #f8faf5;
+  counter-increment: modules;
+}
+
+.programme-module-list li::before {
+  content: counter(modules, decimal-leading-zero);
+  color: #a18a4a;
+  font-family: var(--serif);
+}
+
+.programme-module-list li strong {
+  flex: 1;
+  color: #355941;
+  font-family: var(--sans);
+  font-size: 12px;
+}
+
+.programme-module-list li span {
+  color: #7b897d;
+  font-size: 10px;
+}
+
+.programme-registration {
+  position: sticky;
+  top: 110px;
+  padding: 28px;
+  border: 1px solid #e3e9e0;
+  background: #f8faf5;
+}
+
+.programme-registration form {
+  display: grid;
+  gap: 14px;
+}
+
+.programme-registration label {
+  display: grid;
+  gap: 7px;
+  color: #536157;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.programme-registration input,
+.programme-registration select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #d9e0d6;
+  border-radius: 0;
+  background: #fff;
+  color: #23392d;
+  font: inherit;
+  font-size: 12px;
+}
+
+.programme-registration .button {
+  width: 100%;
+  justify-content: center;
+}
+
+.programme-empty-inline,
+.programme-success,
+.programme-places {
+  padding: 14px 16px;
+  border-left: 2px solid #ad9250;
+  color: #617064;
+  background: #f2f5ed;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.programme-success {
+  border-color: #56805d;
+}
+
+@media (max-width: 900px) {
+  .programme-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .programme-detail-grid,
+  .programme-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .programme-registration {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .programme-banner {
+    padding: 58px 0;
+  }
+
+  .programme-banner h1 {
+    font-size: 43px;
+  }
+
+  .programme-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .programme-detail-visual,
+  .programme-detail-visual img {
+    min-height: 250px;
+  }
+
+  .programme-detail-layout {
+    gap: 28px;
+  }
+}

@@ -1,0 +1,12 @@
+.env
+/vendor/
+/node_modules/
+/storage/logs/*
+/storage/cache/*
+/storage/livres/*
+/storage/exports/
+/public/uploads/**
+!/public/uploads/**/
+!/public/uploads/**/*.htaccess
+!/storage/logs/.gitkeep
+!/storage/cache/.gitkeep

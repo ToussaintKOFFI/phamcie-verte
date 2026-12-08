@@ -1,0 +1,296 @@
+:root {
+  --green-950: #104a32;
+  --green-900: #176b45;
+  --green-800: #287c52;
+  --green-700: #3b9565;
+  --green-200: #cfe2d4;
+  --green-100: #e8f4ec;
+  --cream: #f7f8f2;
+  --paper: #fff;
+  --ink: #25352c;
+  --muted: #6d786f;
+  --gold: #c6a64b;
+  --line: #e2e9e2;
+}
+
+html { scroll-padding-top: 88px; }
+body { background: var(--cream); color: var(--ink); }
+::selection { color: white; background: var(--green-800); }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.three-scene {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+[data-three-root][data-scene-ready] > .three-scene { opacity: 1; }
+.three-canvas { width: 100%; height: 100%; display: block; }
+.hero-immersive,
+.intro-section,
+.catalog-section,
+.botanical-section,
+.academy-section,
+.library-section,
+.news-section,
+.site-footer,
+.pharmacy-hero,
+.pharmacy-story,
+.pharmacy-vision,
+.pharmacy-values,
+.pharmacy-conversion { isolation: isolate; }
+.library-section,
+.news-section { position: relative; overflow: hidden; }
+.hero-immersive > :not(.three-scene),
+.botanical-section > .container,
+.academy-section > .container,
+.library-section > .container,
+.news-section > .container,
+.site-footer > .container,
+.pharmacy-hero > .container,
+.pharmacy-story > .container,
+.pharmacy-vision > .container,
+.pharmacy-values > .container,
+.pharmacy-conversion > .container {
+  position: relative;
+  z-index: 2;
+}
+.hero-immersive {
+  min-height: min(820px, 100svh);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 79% 37%, rgba(59,149,101,.36), transparent 34%),
+    linear-gradient(118deg, #0d3d2c 4%, #104a32 52%, #176b45 100%);
+}
+.hero-immersive .hero-grain { z-index: 1; opacity: .2; }
+.hero-immersive .hero-grid { min-height: 630px; grid-template-columns: 1.12fr .88fr; }
+.hero-immersive .hero-copy { max-width: 550px; }
+.hero-immersive h1 { max-width: 620px; font-size: clamp(50px, 5.4vw, 78px); letter-spacing: -.055em; }
+.hero-immersive .hero-lead { max-width: 470px; font-size: 15px; }
+.hero-immersive .hero-art {
+  width: min(100%, 430px);
+  height: 440px;
+  border: 1px solid rgba(244,248,235,.16);
+  border-radius: 48% 48% 3px 3px;
+  background:
+    radial-gradient(circle at 69% 25%, rgba(198,166,75,.78) 0 12%, transparent 12.5%),
+    radial-gradient(ellipse at 50% 100%, #557852 0, #263f35 64%, #1d4936 100%);
+  box-shadow: 0 40px 100px rgba(3,28,18,.28);
+}
+.hero-immersive[data-scene-ready] .hero-art { opacity: 0; transition: opacity .7s ease; }
+.hero-immersive .hero-stamp { backdrop-filter: blur(7px); }
+.hero-immersive .hero-bottom { margin-top: -3px; }
+.hero-immersive .button { min-height: 54px; }
+.hero-immersive .hero-caption { backdrop-filter: blur(8px); }
+
+.intro-section { position: relative; overflow: hidden; }
+.intro-grid { position: relative; z-index: 1; }
+.intro-visual { box-shadow: 20px 20px 0 rgba(198,166,75,.2); }
+.intro-grid > div:last-child { padding-left: 2vw; }
+.values-row { position: relative; z-index: 1; }
+.value-item { transition: transform .35s ease; }
+.value-item:hover { transform: translateY(-5px); }
+
+.catalog-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 3% 95%, rgba(198,166,75,.12), transparent 24%),
+    var(--green-100);
+}
+.category-card {
+  position: relative;
+  min-height: 224px;
+  overflow: hidden;
+  border: 1px solid rgba(16,74,50,.08);
+  border-radius: 0;
+  background: linear-gradient(150deg, #dcebdd, #b5cbb4);
+  box-shadow: 0 12px 35px rgba(16,74,50,.06);
+  transform: perspective(900px) translateZ(0);
+  transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease;
+}
+.category-card::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255,255,255,.4);
+  background: linear-gradient(130deg, transparent 30%, rgba(255,255,255,.2), transparent 62%);
+  content: "";
+  opacity: 0;
+  transition: opacity .45s ease;
+  pointer-events: none;
+}
+.category-card:hover {
+  box-shadow: 0 24px 55px rgba(16,74,50,.16);
+  transform: perspective(900px) translateY(-7px) rotateX(2deg);
+}
+.category-card:hover::after { opacity: 1; }
+.category-card img { transition: transform .8s cubic-bezier(.2,.8,.2,1); }
+.category-card:hover img { transform: scale(1.08); }
+.category-symbol { font-size: 54px; }
+.category-info strong { font-family: var(--serif); }
+.card-arrow { transition: transform .3s ease, color .3s ease; }
+.category-card:hover .card-arrow { color: var(--gold); transform: translate(3px,-3px); }
+
+.products-section { position: relative; overflow: hidden; background: #fff; }
+.product-card {
+  border: 1px solid #e8ede7;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 0 12px 38px rgba(16,74,50,.055);
+  transform-style: preserve-3d;
+  transition: box-shadow .35s ease, border-color .35s ease;
+}
+.product-card:hover { border-color: #c8dcca; box-shadow: 0 24px 55px rgba(16,74,50,.14); }
+.product-image { background: linear-gradient(145deg, #edf4e9, #d9e8d8); }
+.product-placeholder { color: #64835d; font-size: 54px; }
+.add-to-cart-form .button { transition: background .25s ease, transform .25s ease; }
+.add-to-cart-form .button:hover { background: var(--green-900); transform: translateY(-2px); }
+
+.botanical-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 74% 40%, rgba(57,114,71,.75), transparent 42%),
+    linear-gradient(120deg, #0c3d2b, #104a32 65%, #1a5d3f);
+}
+.botanical-section::before {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(10,48,33,.88), rgba(10,48,33,.14) 83%);
+  content: "";
+  pointer-events: none;
+}
+.botanical-section .botanical-grid { position: relative; z-index: 2; }
+.botanical-section .plant-list { backdrop-filter: blur(3px); }
+.plant-row { transition: background .35s ease, transform .35s ease; }
+.plant-row:hover { background: rgba(255,255,255,.07); transform: translateX(5px); }
+
+.academy-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 100% 12%, rgba(198,166,75,.13), transparent 35%),
+    #f7f8f2;
+}
+.academy-intro { max-width: 850px; }
+.course-card {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: 0 13px 36px rgba(16,74,50,.06);
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+.course-card:hover { box-shadow: 0 23px 48px rgba(16,74,50,.13); transform: translateY(-6px); }
+.course-card > img { transition: transform .7s ease; }
+.course-card:hover > img { transform: scale(1.04); }
+.book-card {
+  border: 1px solid var(--line);
+  box-shadow: 0 18px 38px rgba(16,74,50,.08);
+  transform: perspective(1000px) rotateY(0);
+  transition: transform .45s ease, box-shadow .45s ease;
+}
+.book-card:hover { box-shadow: 0 25px 55px rgba(16,74,50,.17); transform: perspective(1000px) rotateY(-2deg) translateY(-4px); }
+.news-section { background: #fff; }
+.news-card { border-bottom: 1px solid var(--line); }
+.news-image { overflow: hidden; background: linear-gradient(145deg, #dce9d9, #aabd9e); }
+.news-image img { transition: transform .8s cubic-bezier(.2,.8,.2,1); }
+.news-card:hover .news-image img { transform: scale(1.06); }
+.news-copy h3 { font-family: var(--serif); }
+
+.testimonials-section { background: #e8f4ec; }
+.testimonial-card {
+  border: 1px solid rgba(16,74,50,.09);
+  border-radius: 0;
+  background: rgba(255,255,255,.8);
+  box-shadow: 0 12px 32px rgba(16,74,50,.06);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.testimonial-card:hover { box-shadow: 0 20px 44px rgba(16,74,50,.12); transform: translateY(-4px); }
+.carousel-control { transition: background .25s ease, transform .25s ease; }
+.carousel-control:hover { transform: scale(1.08); }
+.contact-section { position: relative; overflow: hidden; }
+.contact-map { border: 8px solid white; box-shadow: 0 20px 55px rgba(16,74,50,.12); }
+.newsletter-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 90% 25%, rgba(198,166,75,.22), transparent 18%),
+    linear-gradient(115deg, #104a32, #176b45);
+}
+.newsletter-section::after {
+  position: absolute;
+  right: -80px;
+  bottom: -180px;
+  width: 440px;
+  height: 440px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(255,255,255,.025), 0 0 0 75px rgba(255,255,255,.025);
+  content: "";
+  pointer-events: none;
+}
+.newsletter-inner { position: relative; z-index: 1; }
+.newsletter-input-row { border-radius: 0; }
+.site-footer { position: relative; overflow: hidden; background: #0c3828; }
+.site-footer .three-scene { opacity: .35; }
+.library-section[data-scene-ready] > .three-scene-library,
+.news-section[data-scene-ready] > .three-scene-editorial { opacity: .3; }
+.shop-hero[data-scene-ready] > .three-scene-shop { opacity: .68; }
+.site-footer .footer-main,
+.site-footer .footer-bottom { position: relative; z-index: 1; }
+.site-footer .brand-mark { color: var(--green-950); background: #e8f4ec; }
+.footer-bottom { border-color: rgba(255,255,255,.18); }
+
+.page-pharmacie { overflow: clip; }
+.institutional-empty {
+  max-width: 640px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+.institutional-copy {
+  max-width: 680px;
+  color: #59685d;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.institutional-copy p { margin: 0 0 1em; }
+.story-timeline,
+.commitment-list,
+.partner-list { list-style: none; margin: 0; padding: 0; }
+.reveal { will-change: transform, opacity; }
+
+@media (max-width: 700px) {
+  .hero-immersive { min-height: auto; }
+  .hero-immersive .hero-grid { min-height: auto; grid-template-columns: 1fr; padding-top: 68px; padding-bottom: 35px; }
+  .hero-immersive h1 { max-width: 560px; font-size: clamp(48px, 13vw, 72px); }
+  .hero-immersive .hero-art { height: 320px; }
+  .hero-immersive[data-scene-ready] .hero-art { display: none; }
+  .hero-immersive .three-scene-home-hero { opacity: .7 !important; }
+  .three-scene-botanical { opacity: .55 !important; }
+  .product-card { box-shadow: 0 9px 24px rgba(16,74,50,.06); }
+  .news-card { padding-bottom: 16px; }
+  .contact-map { border-width: 4px; }
+  .newsletter-section::after { right: -210px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .three-scene { display: none; }
+  .site-header,
+  .category-card,
+  .category-card img,
+  .product-card,
+  .course-card,
+  .book-card,
+  .news-image img,
+  .testimonial-card,
+  .brand-mark { transition: none !important; }
+}

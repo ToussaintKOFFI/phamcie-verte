@@ -1,0 +1,315 @@
+/* Shared finishing styles for administration modules with compact, bespoke forms. */
+.admin-body .admin-page {
+  display: grid;
+  gap: 18px;
+}
+
+.admin-body .admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.admin-body .admin-grid > *,
+.admin-body .admin-card {
+  min-width: 0;
+}
+
+.admin-body .admin-page-heading {
+  margin: 0;
+}
+
+.admin-body .admin-filter {
+  display: flex;
+  justify-content: flex-start;
+  align-items: end;
+  gap: 12px;
+  padding: 15px 18px;
+  border: 1px solid #e2e8dc;
+  border-radius: 14px;
+  background: #fffefa;
+  box-shadow: 0 7px 22px rgba(26, 58, 38, .05);
+}
+
+.admin-body .admin-filter label,
+.admin-body .admin-card > form:not([class]) > label {
+  display: grid;
+  min-width: 0;
+  gap: 7px;
+  color: #4c6251;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.admin-body .admin-card > form:not([class]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.admin-body .admin-card > form:not([class]) > label:has(textarea),
+.admin-body .admin-card > form:not([class]) > label:has(select),
+.admin-body .admin-card > form:not([class]) > button,
+.admin-body .admin-card > form:not([class]) > fieldset {
+  grid-column: 1 / -1;
+}
+
+.admin-body .admin-card > form:not([class]) :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea),
+.admin-body .admin-filter select {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #d9e2d4;
+  border-radius: 9px;
+  color: #263b2e;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+
+.admin-body .admin-card > form:not([class]) textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.admin-body .admin-card > form:not([class]) :where(input, select, textarea):focus,
+.admin-body .admin-filter select:focus {
+  border-color: #79a66f;
+  box-shadow: 0 0 0 3px rgba(106, 157, 91, .14);
+  outline: none;
+}
+
+.admin-body .admin-card > form:not([class]) > button {
+  justify-self: start;
+}
+
+.admin-body .admin-card :where(table) {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  color: #35473a;
+  font-size: 12px;
+}
+
+.admin-body .admin-card > table {
+  display: block;
+  overflow-x: auto;
+  margin-top: 12px;
+  border: 1px solid #e7ebe1;
+  border-radius: 12px;
+  background: #fff;
+  scrollbar-color: #a5b593 #edf0e7;
+}
+
+.admin-body .admin-card > table thead,
+.admin-body .admin-card > table tbody {
+  min-width: 100%;
+}
+
+.admin-body .admin-card > table th,
+.admin-body .admin-card > table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e9eee6;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.admin-body .admin-card > table th {
+  color: #536458;
+  background: #f1f6ed;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.admin-body .admin-card > table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.admin-body .admin-card > table tbody tr:hover {
+  background: #f8faf5;
+}
+
+.admin-body .admin-card > table td form:not([class]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+}
+
+.admin-body .admin-table-wrap td form:not([class]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+}
+
+.admin-body .admin-table-wrap td form:not([class]) button,
+.admin-body .admin-card > table td form:not([class]) button {
+  white-space: nowrap;
+}
+
+.admin-body .account-photo-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border-color: #dce8d8;
+  background: linear-gradient(120deg, #fffefa, #f2f8ec);
+}
+
+.admin-body .account-photo-preview {
+  display: flex;
+  min-width: 220px;
+  align-items: center;
+  gap: 14px;
+}
+
+.admin-body .account-photo-avatar {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  overflow: hidden;
+  place-items: center;
+  border: 3px solid #e0edda;
+  border-radius: 50%;
+  color: #fff;
+  background: #17623b;
+  font-size: 24px;
+  font-weight: 750;
+}
+
+.admin-body .admin-module-page { display: grid; gap: 18px; min-width: 0; }
+.admin-body .admin-module-links { display: flex; flex-wrap: wrap; gap: 9px; }
+.admin-body .admin-module-links a { padding: 9px 13px; border: 1px solid #dfe8db; border-radius: 999px; color: #28583b; background: #fff; font-size: 12px; font-weight: 700; text-decoration: none; }
+.admin-body .admin-overview-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.admin-body .admin-overview-grid article,
+.admin-body .admin-panel { min-width: 0; padding: 19px; border: 1px solid #e1e8dc; border-radius: 14px; background: #fffefa; box-shadow: 0 7px 22px rgba(26, 58, 38, .045); }
+.admin-body .admin-overview-grid article { display: grid; gap: 8px; }
+.admin-body .admin-overview-grid article span { color: #637267; font-size: 12px; }
+.admin-body .admin-overview-grid article strong { color: #205b3b; font-size: 25px; }
+.admin-body .admin-dashboard-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.admin-body .admin-dashboard-grid > * { min-width: 0; }
+.admin-body .admin-panel h2 { margin: 0 0 14px; color: #263b2e; font-size: 17px; }
+.admin-body .admin-filter-form,
+.admin-body .admin-form-grid { display: flex; flex-wrap: wrap; align-items: end; gap: 13px; padding: 16px; border: 1px solid #e1e8dc; border-radius: 13px; background: #fffefa; }
+.admin-body .admin-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.admin-body .admin-filter-form label,
+.admin-body .admin-form-grid label { display: grid; min-width: 150px; flex: 1 1 160px; gap: 6px; color: #4c6251; font-size: 12px; font-weight: 650; }
+.admin-body .admin-form-grid .admin-form-span { grid-column: 1 / -1; }
+.admin-body .admin-filter-form :where(input, select),
+.admin-body .admin-form-grid :where(input, select, textarea),
+.admin-body .admin-inline-form :where(input, select) { min-height: 40px; padding: 8px 10px; border: 1px solid #d9e2d4; border-radius: 8px; color: #263b2e; background: #fff; font: inherit; font-size: 12px; }
+.admin-body .admin-form-grid textarea { width: 100%; resize: vertical; }
+.admin-body .admin-table-wrap { overflow-x: auto; border: 1px solid #e4e9df; border-radius: 12px; background: #fffefa; }
+.admin-body .admin-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.admin-body .admin-table :where(th, td) { padding: 11px 13px; border-bottom: 1px solid #e9eee6; text-align: left; vertical-align: middle; }
+.admin-body .admin-table th { color: #536458; background: #f1f6ed; white-space: nowrap; }
+.admin-body .admin-table td small { display: block; margin-top: 4px; color: #6c7b70; }
+.admin-body .admin-inline-form { display: contents; }
+.admin-body .admin-link-list { display: grid; gap: 7px; padding: 0; list-style: none; }
+.admin-body .admin-link-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid #e9eee6; }
+.admin-body .admin-link-list a { color: #28583b; font-weight: 700; }
+.admin-body .email-template-preview { max-height: 440px; overflow: auto; margin: 10px 0; padding: 14px; border: 1px solid #e2e8dc; border-radius: 10px; background: #f5f8f2; }
+.admin-body .email-template-preview pre { white-space: pre-wrap; }
+
+@media (max-width: 900px) {
+  .admin-body .admin-overview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-body .admin-dashboard-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .admin-body .admin-form-grid { grid-template-columns: 1fr; }
+  .admin-body .admin-form-grid .admin-form-span { grid-column: auto; }
+  .admin-body .admin-filter-form { align-items: stretch; }
+  .admin-body .admin-overview-grid article { padding: 14px; }
+}
+
+.admin-body .account-photo-avatar img,
+.admin-body .admin-profile-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.admin-body .account-photo-preview h2,
+.admin-body .account-photo-preview p {
+  margin: 0;
+}
+
+.admin-body .account-photo-preview p {
+  margin-top: 5px;
+  color: #68786b;
+  font-size: 12px;
+}
+
+.admin-body .admin-profile-photo-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+
+.admin-body .admin-profile-photo-form label {
+  display: grid;
+  gap: 6px;
+  color: #4c6251;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.admin-body .admin-profile-photo-form input[type="file"] {
+  max-width: min(100%, 280px);
+  color: #46584b;
+  font: inherit;
+  font-size: 11px;
+}
+
+.admin-body .admin-profile-photo-form small {
+  color: #758276;
+  font-size: 10px;
+  font-weight: 450;
+}
+
+.admin-body .admin-profile-photo-form .button {
+  min-height: 42px;
+  white-space: nowrap;
+}
+
+.admin-shell-page .admin-profile-avatar {
+  overflow: hidden;
+}
+
+@media (max-width: 760px) {
+  .admin-body .admin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-body .admin-card > form:not([class]) {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-body .admin-card > form:not([class]) > label:has(textarea),
+  .admin-body .admin-card > form:not([class]) > label:has(select),
+  .admin-body .admin-card > form:not([class]) > button,
+  .admin-body .admin-card > form:not([class]) > fieldset {
+    grid-column: auto;
+  }
+
+  .admin-body .account-photo-card,
+  .admin-body .admin-profile-photo-form {
+    align-items: stretch;
+  }
+
+  .admin-body .admin-profile-photo-form {
+    width: 100%;
+  }
+}

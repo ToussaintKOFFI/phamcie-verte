@@ -1,0 +1,134 @@
+/* Le même header blanc, au repos comme pendant le défilement, sur tout le site public. */
+.site-public .topbar { display: none; }
+.site-public .site-header-home,
+.site-public .site-header-home:not(.is-scrolled),
+.site-public .site-header-home.is-scrolled {
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  border: 0;
+  border-bottom: 1px solid rgba(23, 75, 53, .1);
+  background: #fff !important;
+  box-shadow: 0 5px 20px rgba(31, 53, 37, .07);
+  backdrop-filter: none;
+}
+.site-public .site-header-home .brand,
+.site-public .site-header-home.is-scrolled .brand { background: #fff; }
+.site-public .site-header-home .main-nav > a.active,
+.site-public .site-header-home .main-nav > .nav-dropdown.active > summary {
+  color: #0e3d2b;
+  background: #c3a15b;
+}
+.site-public .site-header-home .nav-wrap,
+.site-public .site-header-home.is-scrolled .nav-wrap {
+  min-height: 96px;
+  grid-template-columns: 205px minmax(0, 1fr);
+  grid-template-rows: 50px 46px;
+}
+.site-public .site-header-home .brand,
+.site-public .site-header-home.is-scrolled .brand {
+  height: 96px;
+  padding: 10px 16px;
+  border-radius: 0 0 24px 24px;
+  box-shadow: 0 8px 22px rgba(14, 61, 43, .09);
+}
+.site-public .site-header-home .brand-logo,
+.site-public .site-header-home.is-scrolled .brand-logo { width: 100%; max-height: 72px; }
+.site-public .site-header-home .nav-actions,
+.site-public .site-header-home.is-scrolled .nav-actions { grid-area: 1 / 2 / 2 / 3; }
+.site-public .site-header-home .main-nav,
+.site-public .site-header-home.is-scrolled .main-nav { display: flex; grid-area: 2 / 2 / 3 / 3; min-height: 44px; padding: 3px 10px; box-shadow: 0 7px 20px rgba(14, 61, 43, .16); }
+.site-public .site-header-home .main-nav > a,
+.site-public .site-header-home .main-nav > .nav-dropdown > summary,
+.site-public .site-header-home.is-scrolled .main-nav > a,
+.site-public .site-header-home.is-scrolled .main-nav > .nav-dropdown > summary { min-height: 34px; }
+.site-public .site-header-home .home-search-form,
+.site-public .site-header-home.is-scrolled .home-search-form { height: 36px; }
+.site-public .site-header-home .icon-link,
+.site-public .site-header-home .mobile-nav > summary,
+.site-public .site-header-home.is-scrolled .icon-link,
+.site-public .site-header-home.is-scrolled .mobile-nav > summary { width: 36px; min-width: 36px; height: 36px; }
+.site-public .site-header-home .cart-count,
+.site-public .site-header-home.is-scrolled .cart-count { color: #173d2b; background: #c3a15b; }
+.site-public .site-header-home .account-link,
+.site-public .site-header-home.is-scrolled .account-link { overflow: hidden; border-radius: 50%; }
+.site-public .site-header-home .account-avatar-image,
+.site-public .site-header-home.is-scrolled .account-avatar-image { display: block; width: 100%; height: 100%; border: 2px solid #fff; border-radius: inherit; object-fit: cover; }
+.site-public .site-header-home .account-avatar-fallback,
+.site-public .site-header-home.is-scrolled .account-avatar-fallback { display: grid; width: 100%; height: 100%; place-items: center; border-radius: inherit; color: #fff; background: #17623b; font-size: 14px; font-weight: 800; text-transform: uppercase; }
+.site-public .homepage-reference .homepage-hero { padding-top: 0; }
+
+@media (max-width: 1250px) {
+  .site-public .site-header-home .nav-wrap,
+  .site-public .site-header-home.is-scrolled .nav-wrap { width: min(1160px, calc(100% - 48px)); grid-template-columns: 205px minmax(0, 1fr); }
+}
+@media (max-width: 1050px) {
+  .site-public .site-header-home .nav-wrap,
+  .site-public .site-header-home.is-scrolled .nav-wrap { width: min(950px, calc(100% - 36px)); grid-template-columns: 185px minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .site-public .site-header-home,
+  .site-public .site-header-home.is-scrolled { position: sticky; }
+  .site-public .site-header-home .nav-wrap,
+  .site-public .site-header-home.is-scrolled .nav-wrap { width: calc(100% - 32px); min-height: 66px; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 66px; gap: 0; }
+  .site-public .site-header-home .brand,
+  .site-public .site-header-home.is-scrolled .brand { width: 160px; height: 66px; grid-area: 1 / 1 / 2 / 2; justify-self: start; padding: 8px 10px; border-radius: 0 0 17px 17px; box-shadow: none; }
+  .site-public .site-header-home .brand-logo,
+  .site-public .site-header-home.is-scrolled .brand-logo { max-height: 50px; }
+  .site-public .site-header-home .main-nav,
+  .site-public .site-header-home.is-scrolled .main-nav { display: none; }
+  .site-public .site-header-home .nav-actions,
+  .site-public .site-header-home.is-scrolled .nav-actions { grid-area: 1 / 2 / 2 / 3; gap: 7px; }
+  .site-public .site-header-home .home-search-form,
+  .site-public .site-header-home.is-scrolled .home-search-form { width: 165px; height: 34px; }
+  .site-public .site-header-home .home-search-form input,
+  .site-public .site-header-home.is-scrolled .home-search-form input { padding-inline: 10px; font-size: 9px; }
+  .site-public .site-header-home .icon-link,
+  .site-public .site-header-home .mobile-nav > summary,
+  .site-public .site-header-home.is-scrolled .icon-link,
+  .site-public .site-header-home.is-scrolled .mobile-nav > summary { width: 34px; min-width: 34px; height: 34px; }
+  .site-public .site-header-home .mobile-nav,
+  .site-public .site-header-home.is-scrolled .mobile-nav { display: block; }
+}
+@media (max-width: 620px) {
+  .site-public .site-header-home .nav-wrap,
+  .site-public .site-header-home.is-scrolled .nav-wrap { width: calc(100% - 24px); min-height: 58px; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 58px; }
+  .site-public .site-header-home .brand,
+  .site-public .site-header-home.is-scrolled .brand { width: 128px; height: 58px; padding: 6px 8px; border-radius: 0 0 14px 14px; }
+  .site-public .site-header-home .brand-logo,
+  .site-public .site-header-home.is-scrolled .brand-logo { max-height: 44px; }
+  .site-public .site-header-home .nav-actions,
+  .site-public .site-header-home.is-scrolled .nav-actions { gap: 5px; }
+  .site-public .site-header-home .home-search-form,
+  .site-public .site-header-home.is-scrolled .home-search-form { width: 91px; height: 32px; }
+  .site-public .site-header-home .home-search-form input,
+  .site-public .site-header-home.is-scrolled .home-search-form input { padding-inline: 8px; font-size: 8px; }
+  .site-public .site-header-home .home-search-form input::placeholder,
+  .site-public .site-header-home.is-scrolled .home-search-form input::placeholder { color: transparent; }
+  .site-public .site-header-home .home-search-form button,
+  .site-public .site-header-home.is-scrolled .home-search-form button { width: 31px; min-width: 31px; }
+  .site-public .site-header-home .home-search-form svg,
+  .site-public .site-header-home.is-scrolled .home-search-form svg { width: 16px; }
+  .site-public .site-header-home .icon-link,
+  .site-public .site-header-home .mobile-nav > summary,
+  .site-public .site-header-home.is-scrolled .icon-link,
+  .site-public .site-header-home.is-scrolled .mobile-nav > summary { width: 32px; min-width: 32px; height: 32px; }
+  .site-public .site-header-home .icon-link svg,
+  .site-public .site-header-home.is-scrolled .icon-link svg { width: 16px; }
+}
+@media (max-width: 390px) {
+  .site-public .site-header-home .brand,
+  .site-public .site-header-home.is-scrolled .brand { width: 112px; }
+  .site-public .site-header-home .home-search-form,
+  .site-public .site-header-home.is-scrolled .home-search-form { width: 36px; border-color: rgba(23, 75, 53, .15); background: #fff; }
+  .site-public .site-header-home .home-search-form input,
+  .site-public .site-header-home.is-scrolled .home-search-form input { position: absolute; width: 1px; height: 1px; padding: 0; opacity: 0; }
+  .site-public .site-header-home .home-search-form button,
+  .site-public .site-header-home.is-scrolled .home-search-form button { width: 34px; min-width: 34px; border: 0; color: #174b35; }
+  .site-public .site-header-home .home-search-form:focus-within,
+  .site-public .site-header-home.is-scrolled .home-search-form:focus-within { position: absolute; right: 0; width: min(220px, calc(100vw - 36px)); background: #fff; }
+  .site-public .site-header-home .home-search-form:focus-within input,
+  .site-public .site-header-home.is-scrolled .home-search-form:focus-within input { position: static; width: 100%; height: 100%; padding: 0 8px; opacity: 1; }
+  .site-public .site-header-home .home-search-form:focus-within button,
+  .site-public .site-header-home.is-scrolled .home-search-form:focus-within button { color: #174b35; }
+}

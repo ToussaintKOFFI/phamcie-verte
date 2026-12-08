@@ -1,0 +1,16 @@
+{
+  "name": "pharmacie-verte-frontend",
+  "private": true,
+  "scripts": {
+    "assets:copy": "node scripts/copy-frontend-assets.js"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.6",
+    "@fontsource/poppins": "^5.2.6",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "chart.js": "^4.6.2",
+    "gsap": "^3.13.0",
+    "three": "^0.180.0"
+  }
+}
